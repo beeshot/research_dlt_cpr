@@ -1,5 +1,13 @@
 # Collection of research and movie scripts by Tina Marquardt
 
+## ABOUT
+Driven by a passion for decentralized systems, I believe in their potential to foster cooperation, collective well-being without centralized
+authorities. My work in blockchain technology anddecentralized governance explores innovative solutions that empower communities and enhance
+collaboration.My surreal filmmaking style complements this vision, creating visual narratives that challenge traditional power structures and imagine new
+possibilities for a decentralized world. Through film, I explore themes of power misuse, loss of connection to nature and possible alternative suchs decentralized decision making and governace, such as collective intelligence. Aiming to inspire viewers to envision a future where cooperation triumphs over central control.
+By merging scientific research with surreal filmmaking, I effectively communicate transformative ideas, fostering interdisciplinary collaboration and inspiring societal progress. My work bridges the gap between technology and art, demonstrating how decentralized systems can lead to a more equitable and peaceful behavior
+among communities and society.
+
 # Themes & Topics:
 ## decentralized systems vs central control, governance, common pool resources, misuse of power, enviromental protection, digital surveillance, distribition of resources, participation & democracy, Decentralized Autonomous Organizations, Carl Gustav Jung, Collective Intelligence, Large-Scale Decison-Making, Bees.
 

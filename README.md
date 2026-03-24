@@ -1,7 +1,7 @@
 # Collection of research and movie scripts by Tina Marquardt
 
 # Themes & Topics:
-## decentralized systems vs central control, governance, common pool resources, missuse of power, enviromental protection, digital surveillance, distribition of resources, participation & democracy, Decentralized Autonomous Organizations, Carl Gustav Jung, Collective Intelligence, Large-Scale Decison-Making, Bees.
+## decentralized systems vs central control, governance, common pool resources, misuse of power, enviromental protection, digital surveillance, distribition of resources, participation & democracy, Decentralized Autonomous Organizations, Carl Gustav Jung, Collective Intelligence, Large-Scale Decison-Making, Bees.
 
 ## ANALYSIS OF LARGE-SCALE DECISION MAKING TOOLS USING A DECENTRALIZED ARCHITECTURE TO GOVERN COMMON POOL RESOURCES
 Tina Marquardt, Norbert Pohlmann
